@@ -8,9 +8,9 @@
 
 \<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/SLIIT-Information%20Technology-00E5FF?style=for-the-badge](https://img.shields.io/badge/SLIIT-Information%20Technology-00E5FF?style=for-the-badge)" alt="SLIIT">
-&#x20; \<img src="[https://img.shields.io/badge/Module-IE3122-00FF88?style=for-the-badge](https://img.shields.io/badge/Module-IE3122-00FF88?style=for-the-badge)" alt="IE3122">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Network%20Security-FF315B?style=for-the-badge](https://img.shields.io/badge/Project-Network%20Security-FF315B?style=for-the-badge)" alt="Network Security">
-&#x20; \<img src="[https://img.shields.io/badge/Group-91-00E5FF?style=for-the-badge](https://img.shields.io/badge/Group-91-00E5FF?style=for-the-badge)" alt="Group 91">
+&#x20; \<img src="[https://img.shields.io/badge/MODULE-IE3122-00FF88?style=for-the-badge](https://img.shields.io/badge/MODULE-IE3122-00FF88?style=for-the-badge)" alt="IE3122">
+&#x20; \<img src="[https://img.shields.io/badge/PROJECT-Network%20Security-FF315B?style=for-the-badge](https://img.shields.io/badge/PROJECT-Network%20Security-FF315B?style=for-the-badge)" alt="Network Security">
+&#x20; \<img src="[https://img.shields.io/badge/GROUP-91-00E5FF?style=for-the-badge](https://img.shields.io/badge/GROUP-91-00E5FF?style=for-the-badge)" alt="Group 91">
 \</p>
 
 \<p align="center">
@@ -51,6 +51,8 @@ Our four-member security assessment team examines these weaknesses, develops a l
 &#x20; \<img src="[https://img.shields.io/badge/Network-Security-00FF88?style=for-the-badge](https://img.shields.io/badge/Network-Security-00FF88?style=for-the-badge)" alt="Network Security">
 &#x20; \<img src="[https://img.shields.io/badge/ACL-Access%20Control-FF315B?style=for-the-badge](https://img.shields.io/badge/ACL-Access%20Control-FF315B?style=for-the-badge)" alt="ACL">
 &#x20; \<img src="[https://img.shields.io/badge/VLAN-Network%20Segmentation-00E5FF?style=for-the-badge](https://img.shields.io/badge/VLAN-Network%20Segmentation-00E5FF?style=for-the-badge)" alt="VLAN">
+&#x20; \<img src="[https://img.shields.io/badge/VPN-Secure%20Connectivity-00FF88?style=for-the-badge](https://img.shields.io/badge/VPN-Secure%20Connectivity-00FF88?style=for-the-badge)" alt="VPN">
+&#x20; \<img src="[https://img.shields.io/badge/OSPF-Routing-FF315B?style=for-the-badge](https://img.shields.io/badge/OSPF-Routing-FF315B?style=for-the-badge)" alt="OSPF">
 \</p>
 
 ### Development & Documentation
@@ -137,7 +139,7 @@ Four mandatory technology areas were individually evaluated by the group members
 | Network Architecture | Dual Firewall with Router Before Both (Screened Subnet) |
 | IDS/IPS              | IPS Integrated into the NGFW                            |
 
-### Individual Proposals
+### Individual Technology Proposals
 
 Each member contributed proposals across the mandatory technology categories.
 
@@ -217,12 +219,12 @@ Secures OSPF routing relationships using message-digest authentication between t
 
 The repository is organised to maintain individual ownership of each member's technical contributions while keeping the shared project resources in one place.
 
-| Member                                                       | Responsibility                                             | Practical Work                 |
-| ------------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------ |
-| [Member 1 – Vithanachchi T.K.](#)                            | ARP Spoofing, TCP SYN Flood, technology proposals          | DAI and BPDU Filter            |
-| [Member 2 – Nimeshani R.M.S.](#)                             | Vishing, Ransomware, technology proposals                  | DHCP Snooping and Root Guard   |
-| [Member 3 – Pathiraja P.M.A.R.](https://github.com/AchiraRP) | Shared VPN Access, DHCP Spoofing, technology proposals     | Port Security and Extended ACL |
-| [Member 4 – Sathurusinghe S.A.P.V.](#)                       | Layer 7 Banking Attack, BYOD Malware, technology proposals | BPDU Guard and OSPF MD5        |
+| Member                            | Responsibility                                                | Practical Work                 |
+| --------------------------------- | ------------------------------------------------------------- | ------------------------------ |
+| Member 1 – Vithanachchi T.K.      | ARP Spoofing, TCP SYN Flood and technology proposals          | DAI and BPDU Filter            |
+| Member 2 – Nimeshani R.M.S.       | Vishing, Ransomware and technology proposals                  | DHCP Snooping and Root Guard   |
+| Member 3 – Pathiraja P.M.A.R.     | Shared VPN Access, DHCP Spoofing and technology proposals     | Port Security and Extended ACL |
+| Member 4 – Sathurusinghe S.A.P.V. | Layer 7 Banking Attack, BYOD Malware and technology proposals | BPDU Guard and OSPF MD5        |
 
 Each member's folder contains their individual documentation, technology proposals, configuration commands, practical logs, evidence and Packet Tracer project files.
 
@@ -238,11 +240,13 @@ The Member 03 contribution includes two completed practical configurations.
 
 **Implementation details:**
 
-- Switch: `SW-BR`
-- Interface: `FastEthernet0/2`
-- Maximum secure MAC addresses: `1`
-- MAC learning: Sticky
-- Violation mode: Shutdown
+| Parameter                    | Configuration   |
+| ---------------------------- | --------------- |
+| Switch                       | SW-BR           |
+| Interface                    | FastEthernet0/2 |
+| Maximum secure MAC addresses | 1               |
+| MAC learning                 | Sticky          |
+| Violation mode               | Shutdown        |
 
 **Verification:**
 
@@ -290,7 +294,7 @@ IE3122-Northbridge-Savings-Finance-Network-Security/
 │
 ├── docs/
 │   ├── assignment/
-│   │   └── [Original SLIIT Assignment Brief]
+│   │   └── Original-SLIIT-Assignment-Brief.pdf
 │   │
 │   └── report/
 │       ├── Northbridge_Network_Security_Technical_Report.pdf
@@ -410,7 +414,7 @@ The project references the following materials and resources, as listed in the s
 
 ## `>_` Academic Project Information
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Institution-SLIIT-00E5FF?style=flat-square](https://img.shields.io/badge/Institution-SLIIT-00E5FF?style=flat-square)" alt="SLIIT">   \<img src="[https://img.shields.io/badge/Programme-BSc%20(Hons)%20in%20IT-00FF88?style=flat-square](https://img.shields.io/badge/Programme-BSc%20\(Hons\)%20in%20IT-00FF88?style=flat-square)" alt="BSc IT">   \<img src="[https://img.shields.io/badge/Module-IE3122-FF315B?style=flat-square](https://img.shields.io/badge/Module-IE3122-FF315B?style=flat-square)" alt="IE3122">   \<img src="[https://img.shields.io/badge/Group-91-00E5FF?style=flat-square](https://img.shields.io/badge/Group-91-00E5FF?style=flat-square)" alt="Group 91"> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Institution-SLIIT-00E5FF?style=flat-square](https://img.shields.io/badge/Institution-SLIIT-00E5FF?style=flat-square)" alt="SLIIT">   \<img src="[https://img.shields.io/badge/Programme-BSc%20%28Hons%29%20in%20IT-00FF88?style=flat-square](https://img.shields.io/badge/Programme-BSc%20%28Hons%29%20in%20IT-00FF88?style=flat-square)" alt="BSc IT">   \<img src="[https://img.shields.io/badge/Module-IE3122-FF315B?style=flat-square](https://img.shields.io/badge/Module-IE3122-FF315B?style=flat-square)" alt="IE3122">   \<img src="[https://img.shields.io/badge/Group-91-00E5FF?style=flat-square](https://img.shields.io/badge/Group-91-00E5FF?style=flat-square)" alt="Group 91"> \</p>
 
 **Project:** Northbridge Savings & Finance – Network Security Upgrade
 
@@ -424,10 +428,6 @@ The project references the following materials and resources, as listed in the s
 
 ---
 
-\<p align="center">
-&#x20; \<b>SECURE THE NETWORK. PROTECT THE DATA. BUILD RESILIENCE.\</b>
-\</p>
+\<p align="center">   \<b>SECURE THE NETWORK. PROTECT THE DATA. BUILD RESILIENCE.\</b> \</p>
 
-\<p align="center">
-&#x20; \<code>[ NORTHBRIDGE NETWORK SECURITY PROJECT ]\</code>
-\</p>
+\<p align="center">   \<code>[ NORTHBRIDGE NETWORK SECURITY PROJECT ]\</code> \</p>
