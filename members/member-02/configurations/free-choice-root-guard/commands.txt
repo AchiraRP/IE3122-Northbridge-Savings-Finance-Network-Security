@@ -1,0 +1,12 @@
+! Member 2 - Root Guard
+! Interface range and commands reproduced from the report.
+
+enable
+configure terminal
+interface range fastEthernet 0/2 - 24
+ spanning-tree guard root
+exit
+end
+
+! Verification command recorded in the report
+show spanning-tree summary

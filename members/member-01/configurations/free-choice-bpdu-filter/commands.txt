@@ -1,0 +1,15 @@
+! Member 1 - BPDU Filter
+! Apply on both SW-HO and SW-BR, on access ports Fa0/2 through Fa0/24.
+
+enable
+configure terminal
+interface range fastEthernet 0/2 - 24
+ spanning-tree portfast
+ spanning-tree bpdufilter enable
+exit
+end
+write memory
+
+! Verification commands recorded in the report
+show running-config
+show spanning-tree summary

@@ -1,0 +1,31 @@
+! Member 1 - Dynamic ARP Inspection
+! Applied on SW-HO. DHCP Snooping is configured first because DAI uses its binding table.
+
+enable
+configure terminal
+ip dhcp snooping
+ip dhcp snooping vlan 10
+interface fastEthernet 0/1
+ ip dhcp snooping trust
+exit
+interface range fastEthernet 0/2 - 24
+ ip dhcp snooping limit rate 10
+exit
+ip arp inspection vlan 10
+interface fastEthernet 0/1
+ ip arp inspection trust
+exit
+interface range fastEthernet 0/2 - 24
+ no ip arp inspection trust
+exit
+end
+write memory
+
+! Verification commands recorded/described in the report
+show ip dhcp snooping binding
+show ip arp inspection vlan 10
+show ip arp inspection interfaces
+show ip arp inspection statistics vlan 10
+show vlan brief
+show ip interface brief
+show running-config | include ip default-gateway

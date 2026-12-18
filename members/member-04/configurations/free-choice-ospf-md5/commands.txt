@@ -1,0 +1,46 @@
+! Member 4 - OSPF MD5 Authentication
+! Lab-only key reproduced from the submitted report.
+
+! R-HO
+enable
+configure terminal
+router ospf 1
+ network 192.168.10.0 0.0.0.255 area 0
+ network 10.0.0.0 0.0.0.3 area 0
+ area 0 authentication message-digest
+exit
+interface gigabitEthernet 0/1
+ ip ospf message-digest-key 1 md5 NorthbridgeKey1
+exit
+
+! R-BR
+enable
+configure terminal
+router ospf 1
+ network 192.168.20.0 0.0.0.255 area 0
+ network 10.0.0.0 0.0.0.3 area 0
+ area 0 authentication message-digest
+exit
+interface gigabitEthernet 0/1
+ ip ospf message-digest-key 1 md5 NorthbridgeKey1
+exit
+
+! Baseline / authentication verification
+show ip ospf neighbor
+show ip ospf interface gigabitEthernet 0/1
+
+! Deliberate mismatched-key test on R-BR only
+configure terminal
+interface gigabitEthernet 0/1
+ no ip ospf message-digest-key 1 md5 NorthbridgeKey1
+ ip ospf message-digest-key 1 md5 WrongKey
+exit
+show ip ospf neighbor
+
+! Restore correct key on R-BR
+configure terminal
+interface gigabitEthernet 0/1
+ no ip ospf message-digest-key 1 md5 WrongKey
+ ip ospf message-digest-key 1 md5 NorthbridgeKey1
+exit
+show ip ospf neighbor

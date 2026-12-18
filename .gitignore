@@ -1,0 +1,29 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / temporary files
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*~
+
+# Office lock files
+~$*
+
+# Packet Tracer autosave / temporary copies
+*.autosave
+*.pkt~
+
+# Local workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.vscode/
+.idea/
+
+# Python caches (only if helper scripts are added later)
+__pycache__/
+*.py[cod]

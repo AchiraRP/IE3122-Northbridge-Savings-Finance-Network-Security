@@ -1,0 +1,21 @@
+! Member 4 - BPDU Guard
+! Demonstrated on SW-BR FastEthernet0/3 (spare port; PC-BR uses Fa0/2).
+
+enable
+configure terminal
+interface fastEthernet 0/3
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+exit
+
+! Verify before and after connecting the rogue switch
+show interfaces status
+show interfaces fastEthernet 0/3
+
+! After disconnecting Rogue-Switch, recover the port
+configure terminal
+interface fastEthernet 0/3
+ shutdown
+ no shutdown
+exit
+show interfaces status

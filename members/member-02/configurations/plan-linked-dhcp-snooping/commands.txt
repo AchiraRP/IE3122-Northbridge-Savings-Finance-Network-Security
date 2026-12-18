@@ -1,0 +1,18 @@
+! Member 2 - DHCP Snooping
+! VLAN 10; Fa0/1 is the trusted DHCP-server-facing port in the report.
+
+enable
+configure terminal
+ip dhcp snooping
+ip dhcp snooping vlan 10
+interface fastEthernet 0/1
+ ip dhcp snooping trust
+exit
+interface range fastEthernet 0/2 - 24
+ ip dhcp snooping limit rate 10
+exit
+end
+
+! Verification commands recorded in the report
+show ip dhcp snooping
+show ip dhcp snooping binding
